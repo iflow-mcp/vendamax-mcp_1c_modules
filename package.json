@@ -1,18 +1,1 @@
-{
-  "name": "mcp-1c-modules-server",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "main": "server.js",
-  "license": "MIT",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.17.3",
-    "globby": "^14.0.0",
-    "zod": "^3.23.8"
-  }
-}
-
-
+{"name": "@iflow-mcp/vendamax-mcp-1c-modules-server", "version": "0.1.0", "type": "module", "main": "server.js", "license": "MIT", "scripts": {"start": "node server.js"}, "bin": {"iflow-mcp-vendamax-mcp-1c-modules-server": "server.js"}, "dependencies": {"@modelcontextprotocol/sdk": "^1.17.3", "globby": "^14.0.0", "zod": "^3.23.8"}}
